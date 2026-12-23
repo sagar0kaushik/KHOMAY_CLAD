@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath><linearGradient id="lq1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="50%" stop-color="#1e2530"/><stop offset="100%" stop-color="#ffffff"/></linearGradient></defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#0d1117"/>
+  <path d="M 300 180 C 440 180 480 340 370 440 C 260 540 120 440 160 300 C 180 220 230 180 300 180 Z" fill="url(#lq1)"/>
+  <circle cx="300" cy="320" r="50" fill="#0d1117"/>
+  <text x="50" y="660" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="32" fill="#ffffff" letter-spacing="-0.5">Liquid Mercury</text>
+  <text x="50" y="695" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#8c9cb3" letter-spacing="1.5">CHROME SHADERS</text>
+  </g>
+</svg>

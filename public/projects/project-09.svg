@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#0f34d6"/>
+  <text x="120" y="240" font-family="'Hiragino Mincho ProN', 'Noto Serif JP', serif" font-weight="700" font-size="140" fill="#ffffff">波</text>
+  <circle cx="480" cy="180" r="14" fill="#ffffff"/>
+  <g stroke="#ffffff" stroke-width="3" fill="none" opacity="0.75" transform="translate(50, 320)">
+    <path d="M 0 30 Q 125 70 250 30 T 500 30"/>
+    <path d="M 0 60 Q 125 100 250 60 T 500 60"/>
+    <path d="M 0 90 Q 125 130 250 90 T 500 90"/>
+    <path d="M 0 120 Q 125 160 250 120 T 500 120"/>
+  </g>
+  <text x="50" y="660" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="32" fill="#ffffff" letter-spacing="-0.5">Tokyo Waves</text>
+  <text x="50" y="695" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#ffffff" letter-spacing="2" opacity="0.8">EDITION // 2026</text>
+  </g>
+</svg>

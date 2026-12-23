@@ -1,0 +1,26 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Build files
+dist/
+build/
+.next/
+.netlify/
+.vercel/
+
+# Logs and local files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/

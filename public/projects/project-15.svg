@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+    <radialGradient id="spg" cx="35%" cy="30%" r="65%"><stop offset="0%" stop-color="#4aa4ff"/><stop offset="30%" stop-color="#145eff"/><stop offset="70%" stop-color="#021f7d"/><stop offset="100%" stop-color="#01071c"/></radialGradient>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#03081c"/>
+  <g transform="translate(300, 330)">
+    <circle cx="0" cy="0" r="180" fill="url(#spg)"/>
+    <ellipse cx="-40" cy="-60" rx="70" ry="30" fill="#ffffff" opacity="0.6" transform="rotate(-20 -40 -60)"/>
+  </g>
+  <text x="50" y="660" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="32" fill="#ffffff" letter-spacing="-0.5">Cosmos Glass</text>
+  <text x="50" y="695" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#5b8cff" letter-spacing="1.5">SYNTHETIC 3D ENGINE</text>
+  </g>
+</svg>

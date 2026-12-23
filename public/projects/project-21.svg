@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#090a0d"/>
+  <g transform="translate(50, 160)">
+    <path d="M 0 350 C 150 330 300 240 480 80" stroke="#00ff55" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M 30 380 C 180 360 320 280 490 140" stroke="#00ff55" stroke-width="8" fill="none" opacity="0.6"/>
+  </g>
+  <text x="50" y="660" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="34" fill="#ffffff" letter-spacing="-0.5">Kinetic Laser</text>
+  <text x="50" y="695" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#00ff55" letter-spacing="2">LIGHT SYSTEM</text>
+  </g>
+</svg>

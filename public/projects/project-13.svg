@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#141416"/>
+  <g transform="translate(160, 140)">
+    <circle cx="140" cy="180" r="130" fill="#28282e"/>
+    <path d="M 40 460 C 50 340 100 280 180 270 C 260 280 300 340 320 460 Z" fill="#1e1e24"/>
+    <path d="M 120 150 C 130 90 200 80 240 130 C 260 170 240 230 190 250 C 150 240 120 200 120 150 Z" fill="#dedede"/>
+  </g>
+  <text x="50" y="660" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="32" fill="#ffffff" letter-spacing="-0.5">Monochrome</text>
+  <text x="50" y="695" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#888894" letter-spacing="1.5">PORTRAIT MONOGRAPH</text>
+  </g>
+</svg>

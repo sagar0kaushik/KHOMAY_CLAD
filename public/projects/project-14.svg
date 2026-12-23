@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#0735f0"/>
+  <text x="60" y="320" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="220" fill="#ffffff" letter-spacing="-10">Aa</text>
+  <text x="260" y="520" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="180" fill="#ffffff" letter-spacing="-8">04</text>
+  <line x1="60" y1="560" x2="540" y2="560" stroke="#ffffff" stroke-width="2" opacity="0.5"/>
+  <text x="60" y="630" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="24" fill="#ffffff">METAARC TYPE SYSTEM</text>
+  <text x="60" y="665" font-family="'Plus Jakarta Sans', sans-serif" font-weight="400" font-size="14" fill="#ffffff" opacity="0.75">GLYPH SET 840 // OPENTYPE</text>
+  </g>
+</svg>

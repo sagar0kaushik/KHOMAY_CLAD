@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#f03a1d"/>
+  <g transform="translate(120, 180)">
+    <path d="M 0 0 L 220 0 C 310 0 360 50 360 140 L 360 380 L 240 380 L 240 150 C 240 110 210 100 170 100 L 0 100 Z" fill="#ffffff"/>
+    <rect x="0" y="160" width="600" height="750" fill="#ffffff"/>
+    <circle cx="300" cy="280" r="35" fill="#121212"/>
+  </g>
+  <text x="50" y="660" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="34" fill="#ffffff" letter-spacing="-1">Rotterdam Typo</text>
+  <text x="50" y="695" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#ffffff" letter-spacing="2" opacity="0.8">FOUNDATION 1928</text>
+  </g>
+</svg>

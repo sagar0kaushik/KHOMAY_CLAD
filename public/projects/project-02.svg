@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ded4c5"/><stop offset="100%" stop-color="#c8bcab"/></linearGradient>
+    <linearGradient id="arch2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ede7dc"/><stop offset="100%" stop-color="#b5a794"/></linearGradient>
+    <filter id="sh2"><feDropShadow dx="15" dy="25" stdDeviation="18" flood-color="#5a4e3f" flood-opacity="0.35"/></filter>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="url(#bg2)"/>
+  <g transform="translate(140, 200)" filter="url(#sh2)">
+    <path d="M 60 450 L 60 140 A 100 100 0 0 1 260 140 L 260 450 L 200 450 L 200 140 A 40 40 0 0 0 120 140 L 120 450 Z" fill="url(#arch2)"/>
+    <path d="M 180 450 L 180 260 A 80 80 0 0 1 340 260 L 340 450 L 290 450 L 290 260 A 30 30 0 0 0 230 260 L 230 450 Z" fill="#d8cbba"/>
+  </g>
+  <text x="50" y="680" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="28" fill="#4d4133" letter-spacing="-0.5">Monolith Forms</text>
+  <text x="50" y="710" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#6d5e4d" letter-spacing="1">SCULPTURAL SPACES</text>
+  </g>
+</svg>

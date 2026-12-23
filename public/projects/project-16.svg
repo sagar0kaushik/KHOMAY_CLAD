@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#eeebe3"/>
+  <text x="70" y="340" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="280" fill="#141416" letter-spacing="-14">03</text>
+  <g transform="translate(430, 200)"><circle cx="0" cy="0" r="28" fill="#0d40f0"/><circle cx="0" cy="80" r="28" fill="#0d40f0"/></g>
+  <line x1="70" y1="480" x2="530" y2="480" stroke="#141416" stroke-width="3"/>
+  <text x="70" y="550" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="28" fill="#141416">Ephemera Calendar</text>
+  <text x="70" y="590" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#717178" letter-spacing="1.5">ANNUAL IDENTITY</text>
+  </g>
+</svg>

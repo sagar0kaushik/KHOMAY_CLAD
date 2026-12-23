@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#101012"/>
+  <g transform="translate(180, 150)">
+    <circle cx="120" cy="180" r="140" fill="#222226"/>
+    <path d="M 60 480 C 70 360 110 280 180 260 C 240 240 270 200 270 140 C 270 80 230 40 160 50 C 90 60 70 120 70 180 Z" fill="#e5e5e5"/>
+    <path d="M 120 180 C 120 140 150 120 180 140 C 200 160 190 200 150 220 Z" fill="#121214"/>
+  </g>
+  <text x="50" y="660" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="32" fill="#ffffff" letter-spacing="-0.5">Aura Profile</text>
+  <text x="50" y="695" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#888894" letter-spacing="1.5">EDITORIAL DIRECTION</text>
+  </g>
+</svg>

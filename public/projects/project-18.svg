@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#f4f4f1"/>
+  <g transform="translate(300, 320)">
+    <rect x="-180" y="-180" width="600" height="750" rx="40" fill="#e9e9e4"/>
+    <g>
+      <circle cx="0" cy="-90" r="10" fill="#18181b"/>
+      <circle cx="45" cy="-78" r="9" fill="#18181b"/>
+      <circle cx="78" cy="-45" r="8" fill="#18181b"/>
+      <circle cx="90" cy="0" r="7" fill="#18181b"/>
+      <circle cx="78" cy="45" r="6" fill="#18181b"/>
+      <circle cx="45" cy="78" r="5" fill="#18181b"/>
+      <circle cx="0" cy="90" r="4" fill="#18181b"/>
+      <circle cx="-45" cy="78" r="5" fill="#18181b"/>
+      <circle cx="-78" cy="45" r="6" fill="#18181b"/>
+      <circle cx="-90" cy="0" r="7" fill="#18181b"/>
+      <circle cx="-78" cy="-45" r="8" fill="#18181b"/>
+      <circle cx="-45" cy="-78" r="9" fill="#18181b"/>
+    </g>
+  </g>
+  <text x="50" y="660" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="32" fill="#18181b" letter-spacing="-0.5">Interface Zero</text>
+  <text x="50" y="695" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#71717a" letter-spacing="1.5">TACTILE HARDWARE</text>
+  </g>
+</svg>

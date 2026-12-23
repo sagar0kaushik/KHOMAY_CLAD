@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath><linearGradient id="sk1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#b062ff"/><stop offset="50%" stop-color="#6922d9"/><stop offset="100%" stop-color="#240754"/></linearGradient></defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="url(#sk1)"/>
+  <path d="M 0 200 Q 200 120 300 320 T 600 280 L 600 750 L 0 750 Z" fill="#4d12a6" opacity="0.7"/>
+  <path d="M 0 380 Q 250 260 400 460 T 600 420 L 600 750 L 0 750 Z" fill="#31086e" opacity="0.85"/>
+  <text x="50" y="660" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="32" fill="#ffffff" letter-spacing="-0.5">Chromatic Silk</text>
+  <text x="50" y="695" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="13" fill="#d8b0ff" letter-spacing="1.5">TACTILE IDENTITY</text>
+  </g>
+</svg>

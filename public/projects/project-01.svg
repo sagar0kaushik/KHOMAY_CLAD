@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <clipPath id="cardRadius"><rect width="600" height="750" rx="28" ry="28"/></clipPath>
+    <filter id="neon1" x="-20%" y="-20%" width="600" height="750">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#cardRadius)">
+  <rect width="600" height="750" fill="#08090b"/>
+  <circle cx="480" cy="180" r="140" fill="none" stroke="#141720" stroke-width="2"/>
+  <circle cx="480" cy="180" r="260" fill="none" stroke="#10131a" stroke-width="2"/>
+  <g transform="translate(480, 160)" stroke="#9dfc00" stroke-width="7" stroke-linecap="round">
+    <line x1="0" y1="-26" x2="0" y2="26"/>
+    <line x1="-26" y1="0" x2="26" y2="0"/>
+  </g>
+  <g transform="translate(140, 270)" filter="url(#neon1)">
+    <text x="-12" y="-12" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="220" fill="#2d5200">未</text>
+    <text x="-6" y="-6" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="220" fill="#528f00">未</text>
+    <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="220" fill="#adff00">未</text>
+  </g>
+  <g transform="translate(320, 530)" filter="url(#neon1)">
+    <text x="-12" y="-12" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="220" fill="#2d5200">来</text>
+    <text x="-6" y="-6" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="220" fill="#528f00">来</text>
+    <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="220" fill="#adff00">来</text>
+  </g>
+  <text x="60" y="700" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="12" fill="#444652" letter-spacing="2">METAARC STUDIO // FUTURE TYPOGRAPHY</text>
+  </g>
+</svg>

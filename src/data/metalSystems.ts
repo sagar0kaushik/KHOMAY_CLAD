@@ -1,0 +1,457 @@
+export interface MetalSystem {
+  id: string;
+  name: string;
+  type: string;
+  subtitle: string;
+  description: string;
+  application: string;
+  specs: string[];
+  image: string;
+  galleryImages?: string[];
+  category: string;
+}
+
+export const metalSystems: MetalSystem[] = [
+  {
+    id: 'MS-001',
+    name: 'Coin Matrix',
+    type: 'Matrix & Geometric Envelope',
+    subtitle: 'Algorithmic 3D circular convex coin projections with light-play depth',
+    description:
+      'Precision-stamped architectural aluminum coin relief modules arranged in algorithmic tessellation. Engineered with concealed clip sub-framing to create dynamic daylight reflection and structural skin depth across building elevations.',
+    application: 'Flagship Showrooms, Cultural Centers & Luxury Residences',
+    specs: [
+      '2.5mm Architectural Grade Aluminum Alloy 3003-H14',
+      'Concealed interlocking clip sub-frame with thermal breaks',
+      'High-performance PVDF 3-coat architectural metallic finish',
+      'Variable projection depth up to 80mm for dynamic shadow cast',
+    ],
+    image: '/facades/catalogue/product-03.webp',
+    category: 'Matrix & Screens',
+  },
+  {
+    id: 'MS-002',
+    name: 'Leaf Matrix',
+    type: 'Biophilic Organic Envelope',
+    subtitle: 'Botanical overlapping leaf tessellation with subtle dimensional tilt',
+    description:
+      'Biophilic-inspired metal envelope composed of interlocking leaf profiles that create a natural organic canopy over building elevations. Engineered for dynamic wind flow, micro-shading, and distinctive aesthetic identity.',
+    application: 'Boutique Hotels, Spa Resorts & High-End Private Residences',
+    specs: [
+      'High-precision CNC laser profiled and press-formed aluminum',
+      'Engineered sub-frame with integrated thermal-break isolators',
+      'Super-durable architectural powder coating (AAMA 2604/2605)',
+      'Natural ventilation cavity with 28% calibrated free open area',
+    ],
+    image: '/facades/catalogue/product-06.webp',
+    category: 'Matrix & Screens',
+  },
+  {
+    id: 'MS-003',
+    name: 'Perforated Panel',
+    type: 'Bio-Climatic Laser Screen',
+    subtitle: 'Graduated perforation density with tailored solar and daylight filtering',
+    description:
+      'Architectural perforated metal screening systems engineered with variable open-area ratios. Balances interior visual privacy, daylight transmission, and solar heat reduction while giving elevations an ethereal evening glow.',
+    application: 'Multi-Level Parking Envelopes, Courtyard Screens & Modern Luxury Villas',
+    specs: [
+      'Solid 3.0mm architectural grade aluminum or weathering Corten steel',
+      'Open area graduated precisely from 15% to 55% for glare control',
+      'Integrated rear LED backlighting channels for nocturnal illumination',
+      'Perimeter folded return flanges for superior wind-pressure rigidity',
+    ],
+    image: '/facades/catalogue/product-17.webp',
+    category: 'Matrix & Screens',
+  },
+  {
+    id: 'MS-004',
+    name: 'Shingles',
+    type: 'Textured Overlapping Skin',
+    subtitle: 'Interlocking multi-planar shingles with crisp horizontal shadow lines',
+    description:
+      'Precision-hemmed architectural metal shingles creating a scaled, multi-dimensional exterior skin. Designed to accommodate natural thermal expansion with concealed dry-hang clips and zero visible surface penetrations.',
+    application: 'Signature Canopies, Contemporary Mansions & Angular Pavilions',
+    specs: [
+      '1.0mm - 1.2mm coated architectural aluminum, titanium-zinc or copper',
+      'Fully concealed hemmed interlocking fastening system',
+      'Class A non-combustible fire safety classification',
+      'Optimized for both vertical elevations and sloped soffit geometry',
+    ],
+    image: '/facades/catalogue/shingles.webp',
+    category: 'Shingles & Cassettes',
+  },
+  {
+    id: 'MS-005',
+    name: 'Blossom',
+    type: 'Sculptural Floral Matrix',
+    subtitle: 'Three-dimensional fluted petals forming an expressive architectural skin',
+    description:
+      'An intricate sculptural metal facade system featuring folded petal geometries that capture and refract natural light. Generates dramatic, evolving shadow patterns throughout the diurnal sun cycle.',
+    application: 'Cultural Centers, Flagship Retail Portals & Luxury Villa Accents',
+    specs: [
+      'Hydro-formed and CNC folded architectural aluminum sheets',
+      'Concealed stainless steel rear bracket matrix with micro-alignment',
+      'Anodized bronze, champagne, and custom PVD titanium finishes',
+      'Engineered for extreme wind pressures up to 3.8 kPa',
+    ],
+    image: '/facades/catalogue/product-04.webp',
+    galleryImages: ['/facades/catalogue/product-04.webp', '/facades/catalogue/product-05.webp'],
+    category: 'Matrix & Screens',
+  },
+  {
+    id: 'MS-006',
+    name: 'Parametric',
+    type: 'Computational 3D Envelope',
+    subtitle: 'Undulating non-standard surface modules generated by algorithmic scripts',
+    description:
+      'Bespoke algorithmic metal facade panels engineered through computational workflows. Each panel is uniquely formed to create a continuous, fluid spatial wave across the elevation without repetitive seam patterns.',
+    application: 'Civic Landmarks, Corporate HQs & Avant-Garde Envelopes',
+    specs: [
+      'Multi-axis CNC brake-pressed aluminum and composite alloys',
+      'Parametrically mapped coordinate mounting anchors',
+      'Sub-millimeter joint tolerance execution and thermal gaps',
+      'Fluoropolymer PVDF finish with 20-year colorfast warranty',
+    ],
+    image: '/facades/catalogue/product-22.webp',
+    category: 'Kinetic & Parametric',
+  },
+  {
+    id: 'MS-007',
+    name: 'Elliptical Rafters',
+    type: 'Aerodynamic Rafter Envelope',
+    subtitle: 'High-aspect elliptical louvers delivering vertical rhythm and solar cut-off',
+    description:
+      'Streamlined extruded elliptical metal rafters designed for expansive vertical spans and canopy soffits. Delivers aerodynamic wind performance, reduced drag, and bold architectural relief.',
+    application: 'Corporate Towers, Airport Terminals, Cantilever Porches & Large Spans',
+    specs: [
+      'Extruded structural architectural alloy 6063-T6 with internal web stiffeners',
+      'Custom chord dimensions from 200mm to 600mm profile depth',
+      'Integrated concealed internal bracket sleeve mounting',
+      'AAMA 2605 3-coat fluoropolymer finish in custom architectural palettes',
+    ],
+    image: '/facades/catalogue/product-15.webp',
+    category: 'Rafters & Louvers',
+  },
+  {
+    id: 'MS-008',
+    name: 'Louvers',
+    type: 'Continuous Ventilated Louver System',
+    subtitle: 'Engineered continuous airflow louvers with integrated weather-stop profile',
+    description:
+      'Heavy-duty architectural metal louvers engineered to balance natural mechanical ventilation with weather protection and crisp horizontal or vertical sightlines across building massings.',
+    application: 'Plant Room Screening, Modern Commercial Podiums & Residential Screens',
+    specs: [
+      'Extruded aluminum alloy with double weather stop drainage lip',
+      'High free-area airflow rating (50%+ active intake area)',
+      'Integrated insect barrier and stainless steel bird deterrent mesh',
+      'Modular clip-in fixing for rapid dry installation and acoustic dampening',
+    ],
+    image: '/facades/catalogue/product-16.webp',
+    category: 'Rafters & Louvers',
+  },
+  {
+    id: 'MS-009',
+    name: 'Square Kinetic Facade',
+    type: 'Wind-Responsive Kinetic Envelope',
+    subtitle: 'Freely pivoting square metal tiles responsive to natural wind currents',
+    description:
+      'Dynamic facade skin consisting of thousands of balanced square metal sequin tiles that flutter gently in natural wind currents, creating living wave patterns of reflected sky and ambient illumination.',
+    application: 'Civic Plazas, Exhibition Pavilions & Signature Atrium Elevations',
+    specs: [
+      'High-reflectivity PVD stainless steel or marine-grade anodized aluminum',
+      'Teflon-bushed stainless pivot pins for silent frictionless motion',
+      'Tested for extreme wind survivability up to 160 km/h gale force',
+      'Computational dynamic weight balancing per elevation zone',
+    ],
+    image: '/facades/catalogue/product-18.webp',
+    category: 'Kinetic & Parametric',
+  },
+  {
+    id: 'MS-010',
+    name: 'Kinetic Facade',
+    type: 'Dynamic Kinetic Art System',
+    subtitle: 'Fluid oscillating architectural tiles transforming static architecture',
+    description:
+      'An architectural kinetic facade system designed to turn building elevations into moving canvases. Highly responsive to subtle ambient breezes, the tiles shimmer and ripple continuously across monumental wall spans.',
+    application: 'Museum Facades, Airport Terminals & High-Impact Commercial Portals',
+    specs: [
+      'Precision CNC laser-cut aluminum and mirror PVD titanium tiles',
+      'Acoustic damper bumpers to eliminate metallic contact chatter',
+      'Stainless steel 316 tensioned cable suspension grid armature',
+      'Modular cassette sub-panels for rapid crane-assisted site installation',
+    ],
+    image: '/facades/catalogue/product-19.webp',
+    category: 'Kinetic & Parametric',
+  },
+  {
+    id: 'MS-011',
+    name: 'Fins Shingles',
+    type: 'Linear Ribbed Shingle System',
+    subtitle: 'Interlocking shingles with integrated vertical fin ribs for deep shadows',
+    description:
+      'A hybrid architectural skin combining the water-shedding advantages of metal shingles with prominent raised fin ribs, producing intense vertical shadow lines, tactile texture, and structural stiffness.',
+    application: 'Feature Tower Spandrels, Angular Penthouses & Contemporary Villas',
+    specs: [
+      'Roll-formed and stamped structural aluminum with integrated fin flange',
+      'Concealed interlocking side hems with secondary internal drainage channel',
+      'High-tensile wind-clip fastening bracketry tested to 3.6 kPa',
+      'Matte architectural powder coating and bespoke patinated textures',
+    ],
+    image: '/facades/catalogue/product-20.webp',
+    category: 'Shingles & Cassettes',
+  },
+  {
+    id: 'MS-012',
+    name: 'Rafters',
+    type: 'Structural Blade & Rafter Cladding',
+    subtitle: 'Sharp rectangular rafter sections for bold horizontal or vertical grids',
+    description:
+      'Monolithic extruded metal rafters creating deep spatial rhythm across facades, canopies, and pergolas. Engineered for long uninterrupted spans with zero visible sag, deflection, or exposed fasteners.',
+    application: 'Commercial Foyers, Cantilever Porticos & Luxury Villa Screening',
+    specs: [
+      'Heavy-wall extruded aluminum profiles (up to 150mm x 300mm cross section)',
+      'Concealed internal slide-mount bracketry with thermal expansion sleeves',
+      'Internal structural reinforcement tubes for extreme wind and cantilever spans',
+      'AAMA 2605 3-coat fluoropolymer finish with high UV and scratch resistance',
+    ],
+    image: '/facades/catalogue/product-21.webp',
+    category: 'Rafters & Louvers',
+  },
+  {
+    id: 'MS-013',
+    name: 'Square Shingles',
+    type: 'Geometric Diamond & Square Shingle',
+    subtitle: 'Symmetric square metal tiles set at 45° or 90° orientation',
+    description:
+      'Crisp square tiles engineered for precise geometric alignment. The interlocking folded hems provide a weather-tight overlapping skin with clean modern shadow lines and excellent thermal expansion tolerance.',
+    application: 'Residential Facades, Modern Pavilions & Boutique Showrooms',
+    specs: [
+      'Folded 1.0mm - 1.5mm architectural aluminum or pre-weathered zinc',
+      'Four-point interlocking corner overlap for seamless continuous grid',
+      'Concealed stainless fixing clips with neoprene isolation washers',
+      'Fire-proof non-combustible classification (Class A ASTM E84)',
+    ],
+    image: '/facades/catalogue/product-23.webp',
+    category: 'Shingles & Cassettes',
+  },
+  {
+    id: 'MS-014',
+    name: 'Rectangular Cassettes',
+    type: 'Engineered Rain-Screen Cassette',
+    subtitle: 'Four-side folded sheet cassettes with deep shadow reveals',
+    description:
+      'Precision-engineered folded metal cassette panels featuring open-joint back-ventilated cavity technology. Delivers flatness, crisp mitred corners, and rapid dry-hang installation across commercial towers.',
+    application: 'Commercial Towers, IT Parks & High-Rise Envelopes',
+    specs: [
+      '2.0mm - 3.0mm solid architectural aluminum sheet alloy 5005-H34',
+      '15mm to 25mm shadow reveal joints with black EPDM backing strip',
+      'Pressure-equalized back-ventilated rain-screen envelope design',
+      'Rigid welded hat stiffener backing to prevent optical oil-canning',
+    ],
+    image: '/facades/catalogue/product-24.webp',
+    category: 'Shingles & Cassettes',
+  },
+  {
+    id: 'MS-015',
+    name: 'Bat Matrix',
+    type: 'Folded Wing Origami Matrix',
+    subtitle: 'Angular multi-faceted bat-wing modules generating dynamic optical shift',
+    description:
+      'Bold angular metal facade modules inspired by aerodynamic wing geometries. The faceted surfaces capture light at alternating angles, producing an optical shift and volumetric depth as viewers move past.',
+    application: 'High-Traffic Urban Boulevards, Retail Flagships & Creative Studios',
+    specs: [
+      'CNC laser cut and multi-axis brake-formed architectural aluminum',
+      'Heavy-duty bracket system with three-axis micro adjustment',
+      'Dual-tone or iridescent color shift PVDF fluoropolymer finishes',
+      'Engineered seismic and thermal movement joints integrated per module',
+    ],
+    image: '/facades/catalogue/product-10.webp',
+    category: 'Matrix & Screens',
+  },
+  {
+    id: 'MS-016',
+    name: 'Pendant Matrix',
+    type: 'Suspended Jewel-Cut Envelope',
+    subtitle: 'Faceted tapered pendant tiles creating an opulent dimensional facade',
+    description:
+      'An opulent architectural cladding system consisting of tapered faceted pendant elements. Arranged in vertical or staggered arrays, it creates a tactile, jewel-like exterior surface with rich shadows.',
+    application: 'Luxury Hospitality, High-End Retail & Monumental Residence Facades',
+    specs: [
+      'Cast or stamped architectural aluminum alloy with precision faceted edges',
+      'Concealed internal locking pins and secondary safety retainers',
+      'PVD brass, brushed copper, titanium black & platinum metallic finishes',
+      'Acoustic dampening pads to absorb environmental vibration',
+    ],
+    image: '/facades/drive/pendant_matrix.webp',
+    category: 'Matrix & Screens',
+  },
+  {
+    id: 'MS-017',
+    name: 'Triangle Matrix',
+    type: 'Geodesic Triangular Mesh Skin',
+    subtitle: 'Triangulated planar and faceted tiles for complex non-orthogonal envelopes',
+    description:
+      'A modular triangular metal facade system capable of cladding free-form double-curved and faceted building masses. Each triangle locks tightly into the engineered sub-grid to resolve complex geometry.',
+    application: 'Cultural Museums, Geodesic Domes & High-Tech Office Envelopes',
+    specs: [
+      'Precision CNC waterjet-cut aluminum panels with return flanges',
+      'Three-point nodal spider connection system for non-coplanar angles',
+      'Variable openness, solid panel, or perforated infill configurations',
+      'Integrated perimeter LED channel housing for nighttime contouring',
+    ],
+    image: '/facades/catalogue/product-25.webp',
+    category: 'Matrix & Screens',
+  },
+  {
+    id: 'MS-018',
+    name: 'Kite Shingles',
+    type: 'Dynamic Rhomboid Kite Cladding',
+    subtitle: 'Elongated kite-shaped shingles with dramatic diagonal sweep',
+    description:
+      'Elongated diamond and kite-shaped architectural metal shingles that impart a striking diagonal rhythm to building elevations. Overlapping folds create natural self-shedding weather protection and high aesthetic drama.',
+    application: 'Curvilinear Elevation Portals, Angular Roofs & Feature Towers',
+    specs: [
+      'Interlocking hemmed aluminum, zinc, or copper sheet (1.2mm thickness)',
+      'Custom aspect ratios tailored to building elevation pitch and curvature',
+      'Hidden clip anchors with allowance for omnidirectional thermal drift',
+      'Superior wind-uplift resistance tested up to 4.2 kPa',
+    ],
+    image: '/facades/catalogue/product-27.webp',
+    category: 'Shingles & Cassettes',
+  },
+{
+  "id": "MS-019",
+  "name": "Triangle Cassette",
+  "type": "Shingles & Cassettes",
+  "subtitle": "Triangular cassette surfaces with raised geometric accents.",
+  "description": "Triangular cassette surfaces with raised geometric accents. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
+  "application": "Architectural elevations, screens and feature detailing, subject to project review",
+  "specs": [
+    "Dimensions and material thickness to be confirmed for the project",
+    "Finish and colour options available on enquiry",
+    "Fixing and support details coordinated with project requirements"
+  ],
+  "image": "/facades/catalogue/product-01.webp",
+  "category": "Shingles & Cassettes"
+},
+{
+  "id": "MS-020",
+  "name": "Kite Matrix Panel",
+  "type": "Matrix & Screens",
+  "subtitle": "A repeating kite-shaped matrix creates a layered geometric metal surface.",
+  "description": "A repeating kite-shaped matrix creates a layered geometric metal surface. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
+  "application": "Architectural elevations, screens and feature detailing, subject to project review",
+  "specs": [
+    "Dimensions and material thickness to be confirmed for the project",
+    "Finish and colour options available on enquiry",
+    "Fixing and support details coordinated with project requirements"
+  ],
+  "image": "/facades/catalogue/product-02.webp",
+  "category": "Matrix & Screens"
+},
+{
+  "id": "MS-021",
+  "name": "Mesh",
+  "type": "Matrix & Screens",
+  "subtitle": "An ornamental openwork metal screen with a repeating geometric pattern.",
+  "description": "An ornamental openwork metal screen with a repeating geometric pattern. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
+  "application": "Architectural elevations, screens and feature detailing, subject to project review",
+  "specs": [
+    "Dimensions and material thickness to be confirmed for the project",
+    "Finish and colour options available on enquiry",
+    "Fixing and support details coordinated with project requirements"
+  ],
+  "image": "/facades/catalogue/product-07.webp",
+  "category": "Matrix & Screens"
+},
+{
+  "id": "MS-022",
+  "name": "Hexa Kinetic",
+  "type": "Kinetic & Parametric",
+  "subtitle": "Hexagonal modules arranged as a textured kinetic facade pattern.",
+  "description": "Hexagonal modules arranged as a textured kinetic facade pattern. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
+  "application": "Architectural elevations, screens and feature detailing, subject to project review",
+  "specs": [
+    "Dimensions and material thickness to be confirmed for the project",
+    "Finish and colour options available on enquiry",
+    "Fixing and support details coordinated with project requirements"
+  ],
+  "image": "/facades/catalogue/product-08.webp",
+  "category": "Kinetic & Parametric"
+},
+{
+  "id": "MS-023",
+  "name": "Fish Tails",
+  "type": "Shingles & Cassettes",
+  "subtitle": "Overlapping angular metal forms create a fish-tail surface pattern.",
+  "description": "Overlapping angular metal forms create a fish-tail surface pattern. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
+  "application": "Architectural elevations, screens and feature detailing, subject to project review",
+  "specs": [
+    "Dimensions and material thickness to be confirmed for the project",
+    "Finish and colour options available on enquiry",
+    "Fixing and support details coordinated with project requirements"
+  ],
+  "image": "/facades/catalogue/product-09.webp",
+  "category": "Shingles & Cassettes"
+},
+{
+  "id": "MS-024",
+  "name": "Hexa Mesh",
+  "type": "Matrix & Screens",
+  "subtitle": "A hexagonal openwork screen for patterned architectural surfaces.",
+  "description": "A hexagonal openwork screen for patterned architectural surfaces. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
+  "application": "Architectural elevations, screens and feature detailing, subject to project review",
+  "specs": [
+    "Dimensions and material thickness to be confirmed for the project",
+    "Finish and colour options available on enquiry",
+    "Fixing and support details coordinated with project requirements"
+  ],
+  "image": "/facades/catalogue/product-11.webp",
+  "category": "Matrix & Screens"
+},
+{
+  "id": "MS-025",
+  "name": "Pyramid Matrix",
+  "type": "Matrix & Screens",
+  "subtitle": "A repeating pyramid-inspired matrix adds geometric depth to metal cladding.",
+  "description": "A repeating pyramid-inspired matrix adds geometric depth to metal cladding. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
+  "application": "Architectural elevations, screens and feature detailing, subject to project review",
+  "specs": [
+    "Dimensions and material thickness to be confirmed for the project",
+    "Finish and colour options available on enquiry",
+    "Fixing and support details coordinated with project requirements"
+  ],
+  "image": "/facades/catalogue/product-12.webp",
+  "category": "Matrix & Screens"
+},
+{
+  "id": "MS-026",
+  "name": "Tree Matrix",
+  "type": "Matrix & Screens",
+  "subtitle": "Tree-inspired repeating modules create an organic metal surface.",
+  "description": "Tree-inspired repeating modules create an organic metal surface. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
+  "application": "Architectural elevations, screens and feature detailing, subject to project review",
+  "specs": [
+    "Dimensions and material thickness to be confirmed for the project",
+    "Finish and colour options available on enquiry",
+    "Fixing and support details coordinated with project requirements"
+  ],
+  "image": "/facades/catalogue/product-13.webp",
+  "category": "Matrix & Screens"
+},
+{
+  "id": "MS-027",
+  "name": "C Channel",
+  "type": "Rafters & Louvers",
+  "subtitle": "C-section metal profiles for architectural detailing and project-specific assemblies.",
+  "description": "C-section metal profiles for architectural detailing and project-specific assemblies. Contact KHOMAY CLAD to discuss the finish, module dimensions and suitability for your elevation.",
+  "application": "Architectural elevations, screens and feature detailing, subject to project review",
+  "specs": [
+    "Dimensions and material thickness to be confirmed for the project",
+    "Finish and colour options available on enquiry",
+    "Fixing and support details coordinated with project requirements"
+  ],
+  "image": "/facades/catalogue/product-14.webp",
+  "category": "Rafters & Louvers"
+}
+];
