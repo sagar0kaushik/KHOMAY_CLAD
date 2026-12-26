@@ -8,7 +8,10 @@ export async function submitEnquiry(data: Record<string,string>, file?: File) {
  }
  const fingerprint=JSON.stringify([data,attachment]);
  const requestId=pending.get(fingerprint) || crypto.randomUUID();pending.set(fingerprint,requestId);
- const response=await fetch('/api/enquiry',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,file:attachment,requestId})});
+// Give up after 40 s so the button never spins forever. A retry reuses the same request ID.
+ let response:Response;
+ try {response=await fetch('/api/enquiry',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,file:attachment,requestId}),signal:AbortSignal.timeout(40000)});}
+ catch {throw new Error('Could not reach the enquiry service. Check your connection or call us.');}
  let result;
  try {result=await response.json();} catch {throw new Error('Enquiry service unavailable. Please call the studio.');}
  if(!response.ok || result.success!==true) throw new Error(result.error || 'Could not save enquiry. Please try again later.');

@@ -4,6 +4,7 @@ export async function enquiry(request, env=process.env) {
  const origin=request.headers.get('origin');
  if(origin && origin!==new URL(request.url).origin)return json({error:'Request not allowed.'},403);
  if(!env.GOOGLE_SCRIPT_URL || !env.GOOGLE_API_SECRET) return json({error:'Enquiry service is not configured. Please call the studio.'},503);
+ if(Number(request.headers.get('content-length')||0)>5800000)return json({error:'Please use a smaller file.'},413);
  let data;
  try { const body=await request.text();if(body.length>5800000)return json({error:'Please shorten your message.'},413);data=JSON.parse(body); } catch {return json({error:'Invalid enquiry.'},400);}
  if(!data || typeof data!=='object' || Array.isArray(data))return json({error:'Invalid enquiry.'},400);

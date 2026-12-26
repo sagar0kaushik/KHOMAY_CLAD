@@ -1,3 +1,4 @@
+import ThemeToggle from './ThemeToggle';
 import { useLayoutEffect, useRef, useState } from 'react';
 import CurvedFacadeCarousel from './CurvedFacadeCarousel';
 import { Link } from 'react-router-dom';
@@ -75,7 +76,10 @@ export default function CardFileHero() {
     <div className="file-hero-masthead">
       <Link to="/" aria-label="KHOMAY CLAD home"><img src="/khomay-clad-white.png" alt="KHOMAY CLAD" width="792" height="132" /></Link>
       <span>Architectural elevation studio</span>
-      <Link to="/contact" className="file-hero-contact">Start a project <ArrowUpRight size={14} /></Link>
+      <div className="flex items-center gap-3 justify-self-end">
+        <Link to="/contact" className="file-hero-contact">Start a project <ArrowUpRight size={14} /></Link>
+        <ThemeToggle />
+      </div>
     </div>
     <div className="file-hero-intro" data-lag="0.12">
       <h1 id="file-hero-title" className="file-hero-heading">Facades for<br /><span>every vision.</span></h1>

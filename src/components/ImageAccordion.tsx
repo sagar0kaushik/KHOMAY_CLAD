@@ -25,8 +25,8 @@ export default function ImageAccordion({ items }: { items: Item[] }) {
             style={{ flexGrow: open ? 7 : 1 }}
             className={`on-media relative block shrink-0 md:shrink md:basis-0 min-w-0 overflow-hidden rounded-xl border bg-[#101010] transition-[flex-grow,height,border-color] duration-[900ms] ease-[cubic-bezier(.33,1,.35,1)] motion-reduce:transition-none ${open ? 'h-[260px] md:h-auto border-white/40' : 'h-12 md:h-auto border-[#262626]'}`}
           >
-            <img src={item.src} alt="" loading="lazy" decoding="async"
-              className={`absolute left-0 top-1/2 -translate-y-1/2 w-full h-[260px] max-w-none object-cover md:left-1/2 md:-translate-x-1/2 md:w-[42cqw] md:h-full transition-[transform,filter] duration-[900ms] ease-out motion-reduce:transition-none ${open ? 'scale-100 brightness-100' : 'scale-[1.06] brightness-50'}`} />
+            <img src={item.src} alt={`${item.label} facade elevation`} loading="lazy" decoding="async" style={{ '--open-w': `calc(100cqw * ${7 / (items.length + 6)} + 4px)` } as React.CSSProperties}
+              className={`absolute left-0 top-1/2 -translate-y-1/2 w-full h-[260px] max-w-none object-cover md:left-1/2 md:-translate-x-1/2 md:w-[var(--open-w)] md:h-full transition-[transform,filter] duration-[900ms] ease-out motion-reduce:transition-none ${open ? 'scale-100 brightness-100' : 'scale-[1.06] brightness-50'}`} />
             <span className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
             <span className={`absolute left-4 bottom-4 right-4 truncate text-[11px] font-mono uppercase tracking-widest text-white transition-opacity duration-500 ${open ? 'opacity-100 delay-200' : 'opacity-100 md:opacity-0'}`}>
               {item.label}

@@ -1,3 +1,4 @@
+import PageReveal from './components/PageReveal';
 import Seo from './components/Seo';
 import ElevationServicesPage from './pages/ElevationServicesPage';
 import SmoothScroll from './components/SmoothScroll';
@@ -37,6 +38,7 @@ function App() {
       <Seo /><SmoothScroll />
       <Navbar onBookMeeting={() => setBookingOpen(true)} />
 
+      <PageReveal />
       <div id="smooth-wrapper"><div id="smooth-content">
       <div className="flex-grow">
         <Routes>

@@ -1,6 +1,6 @@
+import { startRipple } from './ripple';
 import { startReveal } from './reveal';
 import WhatsAppButton from './components/WhatsAppButton';
-import ThemeToggle from './components/ThemeToggle';
 import ErrorBoundary from './components/ErrorBoundary';
 import { StrictMode } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
@@ -21,5 +21,16 @@ if (root.hasChildNodes()) hydrateRoot(root, app);
 else createRoot(root).render(app);
 
 // Separate root: the toggle is not part of the prerendered HTML.
-createRoot(document.body.appendChild(document.createElement('div'))).render(<><ThemeToggle /><WhatsAppButton /></>);
+createRoot(document.body.appendChild(document.createElement('div'))).render(<WhatsAppButton />);
 startReveal();
+startRipple();
+
+// After a new deployment, an open tab may ask for files that no longer exist: reload once.
+window.addEventListener('vite:preloadError', event => {
+  try {
+    if (Date.now() - Number(sessionStorage.getItem('reloaded-at')) < 30000) return;
+    sessionStorage.setItem('reloaded-at', String(Date.now()));
+  } catch { return; }
+  event.preventDefault();
+  window.location.reload();
+});

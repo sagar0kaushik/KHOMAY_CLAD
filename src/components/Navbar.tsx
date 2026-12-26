@@ -1,3 +1,4 @@
+import ThemeToggle from './ThemeToggle';
 import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -269,6 +270,8 @@ export default function Navbar({ onBookMeeting }: NavbarProps) {
               <span>LET'S TALK</span>
               <ArrowUpRight size={11} />
             </Link>
+
+            <ThemeToggle />
 
             {/* Mobile Hamburger Button */}
             <button

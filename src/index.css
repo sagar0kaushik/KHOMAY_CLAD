@@ -518,7 +518,6 @@ main > section { max-width:100%; }
 }
 
 ::selection { background: #295bff; color: #fff; }
-body { transition: background-color .3s, color .3s; }
 html[data-theme="light"] { color-scheme: light; }
 html[data-theme="light"] img[src^="/khomay"] { filter: brightness(0) opacity(.85); }
 html[data-theme="light"] .footer-wordmark stop { stop-color: #14223a; }
@@ -540,7 +539,7 @@ html[data-theme="light"] body, html[data-theme="light"] .file-hero { background:
 html[data-theme="light"] .file-hero .hero-material-orbit { background: transparent; }
 @media (prefers-reduced-motion: no-preference) {
   [data-reveal="pre"] { opacity: 0; translate: 0 36px; }
-  [data-reveal] { transition: opacity .7s ease, translate .7s cubic-bezier(.2,.8,.2,1); }
+  [data-reveal] { transition: opacity .7s ease, translate .8s cubic-bezier(.34,1.45,.5,1); }
   [data-reveal="in"] { opacity: 1; translate: 0 0; }
 }
 /* Tighter desktop rhythm. */
@@ -550,3 +549,79 @@ html[data-theme="light"] .file-hero .hero-material-orbit { background: transpare
   #studio-introduction h2 { margin-bottom: 0; }
   .gradient-opening, .gradient-ending { padding-inline: max(5vw, calc((100% - 1280px) / 2)); }
 }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+@media (prefers-reduced-motion: no-preference) {
+  button, a[class*="rounded"] { transition: scale .35s cubic-bezier(.34,1.56,.64,1), background-color .25s, border-color .25s, color .25s; }
+  button:active, a[class*="rounded"]:active { scale: .95; }
+}
+.facade-fin { background-color: var(--fin); background-image: linear-gradient(90deg, rgba(0,0,0,.55), rgba(255,255,255,.22) 45%, rgba(0,0,0,.35)), linear-gradient(180deg, rgba(255,255,255,.12), rgba(0,0,0,.45)); transition: transform .5s cubic-bezier(.22,1,.36,1), filter .5s, background-color .6s; }
+@media (prefers-reduced-motion: no-preference) {
+  .facade-fin { animation: fin-in .9s cubic-bezier(.34,1.4,.5,1) backwards; }
+  .facade-fin:nth-child(odd) { animation-delay: .12s; }
+}
+@keyframes fin-in { from { translate: 0 40px; opacity: 0; } }
+
+/* Desktop layouts. Phones and tablets keep the single-column design. */
+@media (min-width: 1536px) { .max-w-7xl { max-width: min(92vw, 1680px); } }
+@media (min-width: 1024px) {
+  .enquiry { max-width: min(90vw, 1280px); display: grid; grid-template-columns: 1fr 1fr; column-gap: 5rem; align-content: start; grid-auto-rows: min-content; }
+  .enquiry > * { grid-column: 1; }
+  .enquiry > h1 { text-align: left; font-size: clamp(3rem, 4.5vw, 4.5rem); line-height: 1.05; }
+  .enquiry > p, .enquiry > div:last-child { text-align: left; justify-content: flex-start; }
+  .enquiry > form, .enquiry > p[role="status"] { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; align-self: start; padding: 2rem; border: 1px solid rgba(255,255,255,.15); border-radius: 2rem; }
+
+  .about-wrap { max-width: min(90vw, 1280px); display: grid; grid-template-columns: repeat(6, 1fr); column-gap: 2rem; align-items: start; }
+  .about-wrap > * { grid-column: 1 / -1; }
+  .about-wrap > details:nth-of-type(-n+3) { grid-column: span 2; }
+  .about-wrap > details:nth-of-type(4), .about-wrap > details:nth-of-type(5) { grid-column: span 3; }
+
+  .owners { max-width: min(90vw, 1280px); display: grid; grid-template-columns: 1fr 1fr; column-gap: 4rem; align-items: center; }
+  .owners > h2 { grid-column: 1; text-align: left; }
+  .owners > div:first-of-type { grid-column: 1; justify-content: flex-start; }
+  .owners > div:last-of-type { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; text-align: left; }
+
+  .palette { max-width: min(90vw, 1280px); display: grid; grid-template-columns: 1.2fr 1fr; column-gap: 4rem; grid-auto-rows: min-content; align-content: center; }
+  .palette > * { grid-column: 2; justify-self: center; }
+  .palette > div:first-of-type { grid-column: 1; grid-row: 1 / span 7; justify-self: stretch; align-self: stretch; height: auto; min-height: 420px; margin: 0; }
+  .palette > div:nth-of-type(2) { justify-self: stretch; }
+
+  .footer-inner > div:first-child { max-width: min(90vw, 1680px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+  .footer-inner > div:first-child > * { margin-top: 0; }
+}
+
+/* Submit button that turns into a progress bar. The fill waits near the end until the server confirms. */
+.progress-button { position: relative; width: 100%; overflow: hidden; border-radius: 999px; padding: 1rem; font-size: .875rem; font-weight: 500; background: #fff; color: #000; }
+.progress-button.is-sending, .progress-button.is-sent { background: #1c1c22; color: #fff; }
+.progress-fill { position: absolute; inset: 0; background: #295bff; transform: scaleX(0); transform-origin: left; }
+.is-sending .progress-fill { transform: scaleX(.9); transition: transform 8s cubic-bezier(.1,.7,.2,1); }
+.is-sent .progress-fill { transform: scaleX(1); transition: transform .4s ease-out; }
+
+/* Minimal project cards: the photo alone, with text revealed on hover or focus. */
+.reveal-text { position: absolute; inset: auto 0 0; padding: 4rem 1.25rem 1.25rem; background: linear-gradient(transparent, rgba(0,0,0,.88)); color: #fff; opacity: 0; transition: opacity .4s; }
+.reveal-text > * { display: block; clip-path: inset(0 0 100% 0); translate: 0 14px; transition: clip-path .5s cubic-bezier(.22,1,.36,1), translate .5s cubic-bezier(.22,1,.36,1); }
+.reveal-text > span { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; opacity: .75; }
+.reveal-text h3 { font-size: 1.35rem; font-weight: 300; margin: .35rem 0; }
+.reveal-text p { font-size: .75rem; line-height: 1.5; margin-bottom: .6rem; opacity: .85; }
+.reveal-card img { transition: transform .8s cubic-bezier(.22,1,.36,1); }
+.reveal-card:hover img, .reveal-card:focus-visible img { transform: scale(1.05); }
+.reveal-card:hover .reveal-text, .reveal-card:focus-visible .reveal-text { opacity: 1; }
+.reveal-card:hover .reveal-text > *, .reveal-card:focus-visible .reveal-text > * { clip-path: inset(0 0 0 0); translate: 0 0; }
+.reveal-text > :nth-child(2) { transition-delay: .06s; } .reveal-text > :nth-child(3) { transition-delay: .12s; } .reveal-text > :nth-child(4) { transition-delay: .18s; }
+@media (hover: none) { .reveal-text, .reveal-text > * { opacity: 1; clip-path: none; translate: 0 0; } }
+
+.project-orbit.minimal .project-orbit-card { overflow: hidden; border: 0; padding: 0; }
+.project-orbit.minimal .project-orbit-card img { width: 100%; height: 100%; object-fit: cover; }
+.project-orbit.minimal .project-orbit-card > div { position: absolute; inset: auto 0 0; padding: 3.5rem 1.1rem 1.1rem; background: linear-gradient(transparent, rgba(0,0,0,.88)); color: #fff; opacity: 0; transition: opacity .4s; }
+.project-orbit.minimal .project-orbit-card > div > * { display: block; color: #fff; margin: .2rem 0; clip-path: inset(0 0 100% 0); translate: 0 12px; transition: clip-path .5s cubic-bezier(.22,1,.36,1), translate .5s cubic-bezier(.22,1,.36,1); }
+.project-orbit.minimal .project-orbit-card:is(:hover, :focus-visible) > div { opacity: 1; }
+.project-orbit.minimal .project-orbit-card:is(:hover, :focus-visible) > div > * { clip-path: inset(0 0 0 0); translate: 0 0; }
+.project-orbit.minimal .project-orbit-card > div > h2 { transition-delay: .07s; } .project-orbit.minimal .project-orbit-card > div > p { transition-delay: .14s; }
+@media (prefers-reduced-motion: reduce) { .reveal-text > *, .project-orbit.minimal .project-orbit-card > div > * { translate: none; clip-path: none; transition: none; } }
+
+.hero-button { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; gap: .6rem; border-radius: 999px; padding: 1rem 1.6rem; font-size: .875rem; font-weight: 500; border: 1px solid rgba(255,255,255,.2); color: #fff; }
+.hero-button.is-solid { background: #fff; border-color: #fff; color: #000; }
+.hero-button::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #295bff; transform: translateY(101%); transition: transform .45s cubic-bezier(.22,1,.36,1); }
+.hero-button:hover::before, .hero-button:focus-visible::before { transform: translateY(0); }
+.hero-button:hover, .hero-button:focus-visible { color: #fff; border-color: #295bff; }
+.hero-button svg { transition: translate .35s; }
+.hero-button:hover svg { translate: 4px 0; }
